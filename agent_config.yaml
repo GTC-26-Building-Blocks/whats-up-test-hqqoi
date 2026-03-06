@@ -1,0 +1,19 @@
+mcp_servers:
+  weather:
+    args:
+    - run
+    - -i
+    - --rm
+    - -e
+    - ENABLED_TOOLS=all
+    - blocky-bits/mcp-weather
+    command: docker
+    transport: stdio
+model:
+  api_key: $OPENROUTER_API_KEY
+  max_tokens: 128000
+  name: z-ai/glm-5
+  temperature: 0.5
+  url: https://openrouter.ai/api/v1
+system_prompt: You are a helpful assistant
+tool_prompt_hints: {}
